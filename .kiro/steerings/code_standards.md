@@ -1,0 +1,1 @@
+/home/victor/workspace/KIRO/steerings_template/code_standards.md
